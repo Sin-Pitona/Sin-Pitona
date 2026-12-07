@@ -50,7 +50,7 @@
   <br />
   Torch
   <br /><br />
-  Работаю в:
+  Work in:
   <br />
   PyCharm
   <br />
