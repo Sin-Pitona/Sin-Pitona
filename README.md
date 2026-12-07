@@ -59,6 +59,9 @@
   VsCode
   <br />
   VoiceStudio
+  <br />
+  Vibecoding is evil.
+  <br />
 </p>
 
 <p align="center">
