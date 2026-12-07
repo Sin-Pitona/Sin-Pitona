@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+C logo  C++ logo  C# logo  python logo  java logo  html logo  css logo  js logo 
+vim logo  pycharm logo  vs code logo  visual studio logo  github logo 
+git logo  blender logo  powershell logo 
+
 <!--
 **Sin-Pitona/Sin-Pitona** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
