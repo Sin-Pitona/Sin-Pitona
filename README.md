@@ -36,9 +36,13 @@
   <br />
   90% - Python
   <br />
-  10% - C++
+  8% - C++
   <br /><br />
-  Немного C# и HTML
+  <br />
+  1% - C#
+  <br /><br />
+  <br />
+  1% - HTML
   <br /><br />
   <br />
   LLM
