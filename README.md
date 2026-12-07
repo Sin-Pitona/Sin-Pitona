@@ -32,7 +32,7 @@
 </div>
 
 <p align="center">
-  16 y.o. 3 года программирую, работал на:
+  16 y.o. 3 year of programming:
   <br />
   90% - Python
   <br />
