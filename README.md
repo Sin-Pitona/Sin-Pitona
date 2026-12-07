@@ -37,13 +37,13 @@
   90% - Python
   <br />
   8% - C++
-  <br /><br />
+  <br />
   <br />
   1% - C#
-  <br /><br />
+  <br />
   <br />
   1% - HTML
-  <br /><br />
+  <br />
   <br />
   LLM
   <br />
