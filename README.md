@@ -3,7 +3,7 @@
   <a href="README.ru.md">Русский</a>
 </p>
 
-<h1 align="center"> Sin-Pitona — Programmer </h1>
+<h1 align="center"> Sin-Pitona - Programmer(Not Vibecoder) </h1>
 <div align="center">
   <img src="https://github.com/Sin-Pitona/Sin-Pitona/blob/main/res/Sin-Pitona%20logo150.png" height="120" alt="Sin-Pitona"  />
   <img width="24" />
