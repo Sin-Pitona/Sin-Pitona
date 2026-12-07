@@ -38,12 +38,9 @@
   <br />
   8% - C++
   <br />
-  <br />
   1% - C#
   <br />
-  <br />
   1% - HTML
-  <br />
   <br />
   LLM
   <br />
